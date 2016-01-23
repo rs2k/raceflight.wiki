@@ -9,7 +9,7 @@
 
 ## How to install:
 
-TODO: Installation instructions
+Using Raceflight configurator, select the firmware_flasher tab and press the "Load firmware [Local}" button, you can now browse to the folder you downloaded the Raceflight firmware to & select the correct firmware.hex for your corresponding Flight Controller target.  Leaving all options unchecked (default) press "Flash firmware".  the Configuration too should now erase and flash the selected firmware to your Flight controller.  Depending on your flight controller, this may prompt the installation of a DFU driver, you may see a windows popup for "installing new hardware", if this happens allow it to complete and then press the "flash firmware" button again.
 
 ## Goals of the Raceflight ecosystem (Raceflight + Multishot)
 
