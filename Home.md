@@ -78,14 +78,14 @@ These settings interact with gyro_lpf somehow, TODO: Figure out what this intera
 
 Default is 0. Sets Acro+ "wow factor."
 
-TODO: Figure out what this actually is
+REVIEW: This setting changes the Rotations per second speed on the far ends of the stick.  Acro+ has an exponential curve on rotations per second of spin or roll rate, this number effect how extreme this is on the far ends of the stick.  More insight is needed on how this is directly related to roll rate/pitch rate but this setting amplifies the rotations per second on the extreme ends of the stick, after 75%-100%?? stick deflection.
 
 ### rc_rate
 
-I can't figure out how you actually set your RC rate since apparently this variable got reassigned as acro+ wow factor... TODO: Figure out what's going on here.
+rc_rate was re-purposed to be the acro+ wow factor in early builds, but this now has it's own setting in the CLI and RC_rate is the same as it in all other Base/Clean/Betaflight MWD's..
 
-TODO: Figure out what all of the rc_rate variables actually do now, rc_rate was acro+ wow factor for a while but now it has its own variable... How exactly do you set your rates now, anyway? They all default to 0.
-
+REVIEW:
 ### Motor PWM variables
 enable_fast_pwm: ??? (Default: OFF)
-motor_pwm_rate: ??? (Default: 400)
+motor_pwm_rate: Sets the refresh rate of the ESC signal, a setting of 1000 would be a 1khz ESC refresh rate. 
+(Default: 400 - I don't believe this to accurately reflect the current value, which is controlled by the rf_loop_ctrl setting as detailed above) this is (I believe) un-linked from the rf_loop_ctrl default settings by enabling the ONESHOT/MULTISHOT_PWM_RATE feature.
