@@ -69,27 +69,26 @@ Yaw: 8.420/1.725/.020
 
 ### gyro_lpf_hz and dterm_lpf_hz
 
-Gyro and Dterm low pass filters now use biquad filters developed by BorisB for Betaflight. Settings for these values from before these new filters were implemented should not be considered applicable anymore. Default values are:
+*Gyro and Dterm low pass filters now use biquad filters developed by BorisB for Betaflight. Settings for these values from before these new filters were implemented should not be considered applicable anymore. Default values are:
 
 gyro_lpf_hz = 60
 dterm_lpf_hz = 40
 
 These settings interact with gyro_lpf somehow, TODO: Figure out what this interaction actually is
 
-### insane_acro_factor
+### acro_plus_factor
 
 Default is 0. Sets Acro+ "wow factor."
 
-REVIEW: This setting changes the Rotations per second speed on the far ends of the stick.  Acro+ has an exponential curve on rotations per second of spin or roll rate, this number effect how extreme this is on the far ends of the stick.  More insight is needed on how this is directly related to roll rate/pitch rate but this setting amplifies the rotations per second on the extreme ends of the stick, after 75%-100%?? stick deflection.
+REVIEW: 
+*acro_plus_factor - This setting changes the Rotations per second speed on the far ends of the stick.  Acro+ has an exponential curve on rotations per second of spin or roll rate, this number effect how extreme this is on the far ends of the stick.  More insight is needed on how this is directly related to roll rate/pitch rate but this setting amplifies the rotations per second on the extreme ends of the stick, after 75%-100%?? stick deflection.
 
 ### rc_rate
-
-rc_rate was re-purposed to be the acro+ wow factor in early builds, but this now has it's own setting in the CLI and RC_rate is the same as it in all other Base/Clean/Betaflight MWD's..
+*rc_rate was re-purposed to be the acro+ wow factor in early builds, but this now has it's own setting in the CLI and RC_rate is the same as it in all other Base/Clean/Betaflight MWD's..
 
 
 ### Motor PWM variables
 REVIEW:
-enable_fast_pwm: ??? (Default: OFF)
-
-motor_pwm_rate: Sets the refresh rate of the ESC signal, a setting of 1000 would be a 1khz ESC refresh rate. 
+*enable_fast_pwm: ??? (Default: OFF)
+*motor_pwm_rate: Sets the refresh rate of the ESC signal, a setting of 1000 would be a 1khz ESC refresh rate. 
 (Default: 400 - I don't believe this to accurately reflect the current value, which is controlled by the rf_loop_ctrl setting as detailed above) this is (I believe) un-linked from the rf_loop_ctrl default settings by enabling the ONESHOT/MULTISHOT_PWM_RATE feature.
