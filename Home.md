@@ -1,0 +1,90 @@
+# Things you need to know about Raceflight
+
+## Downloads:
+
+* Raceflight: https://www.dropbox.com/sh/b6owf9b3z45ytpt/AAA4MXZ96YPXCLagoujpq7mja?dl=0
+* Multishot for BLHeli: https://www.dropbox.com/sh/e2ixmcim29grk42/AAALTM4hNB0lIq7ktDD5J_E1a?dl=0
+* Configurator Chrome App: https://chrome.google.com/webstore/detail/raceflight-configurator/ffkgelfmnmeofidahjaefimpdgekflha/
+
+## How to install:
+
+TODO: Installation instructions
+
+## Goals of the Raceflight ecosystem (Raceflight + Multishot)
+
+Use increased control loop frequency, decreased control loop latency, and improved control algorithms to make your aircraft fly more precisely with less tuning.
+
+## Differences from Betaflight
+
+* Multishot PWM on motor outputs provides lower motor control latency and the possibility of more frequent motor throttle commands (up to 32khz).
+* 4khz loop times and beyond
+* The latest iteration of RS2k's Acro+ mode
+* Flight controllers with F4 CPUs use a different PID scale
+* Low pass filters work differently
+* Latest Air Mode changes from Betaflight 2.3.3 are not yet merged into Raceflight (as of 2016-01-23)
+
+## New and modified CLI options, what they do, and the default settings
+
+### gyro_lpf
+
+(As of 2016-01-23)
+
+Options are:
+L1, M1, M2, M4, M8, H1, H2, H4, and H8.
+
+Default on Revolution is H4, M4 is recommended for all targets.
+
+For F1s and most F3s
+L1 is 1KHz gyro with 1KHz motor write
+M1, M2, M4, M8, H1, H2, H4, H8 is 2KHz gyro using bypassed DLPF config with 2KHz motor write and looptime (No aliasing)
+
+For some F3s and Revo:
+L1 is 1KHz gyro with 1KHz motor write
+M1 is 1KHz gyro using medium DLPF config with 1KHz motor write and looptime (No aliasing)
+M2 is 2KHz gyro using medium DLPF config with 2KHz motor write and looptime (No aliasing)
+M4 is 4KHz gyro using medium DLPF config with 4KHz motor write and looptime (No aliasing)
+M8 is 8KHz gyro using medium DLPF config with 8KHz motor write and looptime (No aliasing) (Not yet recommended)
+H1 is 1KHz gyro using bypassed DLPF config with 1KHz motor write and looptime (No aliasing)
+H2 is 2KHz gyro using bypassed DLPF config with 2KHz motor write and looptime (No aliasing)
+H4 is 4KHz gyro using bypassed DLPF config with 4KHz motor write and looptime (No aliasing)
+H8 is 8KHz gyro using bypassed DLPF config with 8KHz motor write and looptime (No aliasing) (Not yet recommended)
+
+For some F3s and non revo F4s
+L1 is 1KHz gyro with 1KHz motor write
+M1, M2, M4, M8 is 8KHz gyro and looptime using medium DLPF config with 4KHz motor write (No aliasing)
+H1, H2, H4, H8 is 8KHz gyro and looptime using high DLPF config with 4KHz motor write (No aliasing)
+
+### PID Controllers
+
+Default PID controller is LUXFLOAT and is recommended. Default PIDs are:
+
+(In Revolution build, as of 2016-01-23)
+(These are the values as set in the CLI. Values in the configurator UI are multiplied by 1/.1/1000)
+Pitch: 6.121/1.4/.025
+Roll: 5.012/1.021/.020
+Yaw: 8.420/1.725/.020
+
+### gyro_lpf_hz and dterm_lpf_hz
+
+Gyro and Dterm low pass filters now use biquad filters developed by BorisB for Betaflight. Settings for these values from before these new filters were implemented should not be considered applicable anymore. Default values are:
+
+gyro_lpf_hz = 60
+dterm_lpf_hz = 40
+
+These settings interact with gyro_lpf somehow, TODO: Figure out what this interaction actually is
+
+### insane_acro_factor
+
+Default is 0. Sets Acro+ "wow factor."
+
+TODO: Figure out what this actually is
+
+### rc_rate
+
+I can't figure out how you actually set your RC rate since apparently this variable got reassigned as acro+ wow factor... TODO: Figure out what's going on here.
+
+TODO: Figure out what all of the rc_rate variables actually do now, rc_rate was acro+ wow factor for a while but now it has its own variable... How exactly do you set your rates now, anyway? They all default to 0.
+
+### Motor PWM variables
+enable_fast_pwm: ??? (Default: OFF)
+motor_pwm_rate: ??? (Default: 400)
