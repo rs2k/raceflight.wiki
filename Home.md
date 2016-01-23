@@ -91,4 +91,5 @@ REVIEW:
 REVIEW:
 * enable_fast_pwm: ??? (Default: OFF)
 * motor_pwm_rate: Sets the refresh rate of the ESC signal, a setting of 1000 would be a 1khz ESC refresh rate. 
-(Default: 400 - I don't believe this to accurately reflect the current value, which is controlled by the rf_loop_ctrl setting as detailed above) this is (I believe) un-linked from the rf_loop_ctrl default settings by enabling the ONESHOT/MULTISHOT_PWM_RATE feature.
+(Default: 400 - I don't believe this to accurately reflect the value as controlled by the rf_loop_ctrl setting)
+* Enabling the feature 'MULTISHOT_PWM_RATE' or 'ONESHOT_PWM_RATE' will use normal PWM to the motors at a frequency set by the value set in 'motor_pwm' at multishot/oneshot signal widths.
