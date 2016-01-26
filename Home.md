@@ -1,5 +1,5 @@
 ![RaceFlight](https://raw.githubusercontent.com/rs2k/raceflight/raceflight/docs/assets/raceflight/raceflight-logo.png)
-# Things you need to know about Raceflight
+# Things you need to know
 
 ## Downloads:
 
