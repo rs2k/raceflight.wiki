@@ -89,8 +89,11 @@ REVIEW:
 
 ### Motor PWM variables
 REVIEW:
-* enable_fast_pwm: ??? (Default: OFF)
+* enable_fast_pwm: ??? (Default: OFF) - for brushed motors
 * motor_pwm_rate: Sets the refresh rate of the ESC signal, a setting of 1000 would be a 1khz ESC refresh rate. 
 (Default: 400 - I don't believe this to accurately reflect the value as controlled by the rf_loop_ctrl setting)
-* Enabling the feature 'MULTISHOT_PWM_RATE' or 'ONESHOT_PWM_RATE' will use normal PWM to the motors at a frequency set by the value set in 'motor_pwm' at multishot/oneshot signal widths.
-* When 'MULTISHOT_PWM_RATE' or 'ONESHOT_PWM_RATE' is disabled the ESC update frequency will be in sync with the looptime.
+* Enabling the feature 'USE_PWM_RATE' will use normal PWM to the motors at a frequency set by the value set in 'motor_pwm_rate' at multishot/oneshot signal widths.
+* When 'USE_PWM_RATE' is disabled the ESC update frequency will be in sync with the looptime.
+
+**NOTE:**
+Some ESCs will not calibrate at high PWM rates > 800hz, but once calibrated they operate fine at those rates. Trick is to set motor_pwm_rate to 400, calibrate the ESCs and then subsequently up the rate until you are satisfied.
