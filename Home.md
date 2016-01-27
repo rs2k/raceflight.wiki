@@ -15,6 +15,7 @@ If you don't want to use the OP bootloader (recommended), make sure you have zad
 1. After the install completes, restart your computer (you can cheat and ensure no browser is running - but it is not guaranteed to work). The board should stay in DFU mode - IF - usb power remains during the reboot. If not, execute step 2 again.
 1. Open up the raceflight configurator.
 1. Go to firmware flasher, select "No reboot sequence"
+![Raceflight Screenshot](https://raw.githubusercontent.com/rs2k/raceflight/raceflight/docs/assets/images/bluejayf4/raceflight-flash.png)
 1. Load Firmware [Local]
 1. Browse to and select the proper hex file. (raceflight_REVO.hex for the revo, for example)
 1. Click flash firmware.
