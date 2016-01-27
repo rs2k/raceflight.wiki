@@ -9,7 +9,7 @@ If you don't want to use the OP bootloader (recommended), make sure you have zad
 1. Open Zadig.
 1. Options > List All Devices
 1. Click on the drop bown box and click the device listed STM32 BOOTLOADER
-![Zadig Screenshot](assets/images/bluejayf4/zadig-dfu.png)
+![Zadig Screenshot](https://raw.githubusercontent.com/rs2k/raceflight/raceflight/docs/assets/images/bluejayf4/zadig-dfu.png)
 1. In the box to the right of the green arrow, select WinUSB (v6.1.7600.16385)
 1. Click Install Driver
 1. After the install completes, restart your computer (you can cheat and ensure no browser is running - but it is not guaranteed to work). The board should stay in DFU mode - IF - usb power remains during the reboot. If not, execute step 2 again.
