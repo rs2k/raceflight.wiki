@@ -3,24 +3,30 @@
 
 ## Installing Raceflight firmware (VCP / DFU boards):
 If you don't want to use the OP bootloader (recommended), make sure you have zadig if you're using Windows. Instructions:
-Step 1. Download Zadig: http://zadig.akeo.ie/
-Step 2. Put device in DFU mode. If this is the first time to put RaceFlight on you need to short the BL or BOOT pads (or press and hold the BOOT tactile button) while plugging the USB into the board.
-Step 3. Open Zadig.
-Step 4. Options > List All Devices
-Step 5. Click on the drop bown box and click the device listed STM32 BOOTLOADER
-Step 6. In the box to the right of the green arrow, select WinUSB (v6.1.7600.16385)
-Step 7. Click Install Driver
-Step 8. After the install completes, restart your computer (you can cheat and ensure no browser is running - but it is not guaranteed to work).
-Step 9. Open up the raceflight configurator.
-Step 10. Go to firmware flasher, select "No reboot sequence"
-Step 11. Load Firmware [Local]
-Step 12. Browse to and select the proper hex file. (raceflight_REVO.hex for the revo, for example)
-Step 13. Click flash firmware.
-Step 14. Your device now works and can be flashed normally through the firmware flasher using load firmware local.
+1. Download Zadig: http://zadig.akeo.ie/
+2. Put device in DFU mode. If this is the first time to put RaceFlight on you need to short the BL or BOOT pads (or press and hold the BOOT tactile button) while plugging the USB into the board.
+3. Open Zadig.
+4. Options > List All Devices
+5. Click on the drop bown box and click the device listed STM32 BOOTLOADER
+6. In the box to the right of the green arrow, select WinUSB (v6.1.7600.16385)
+7. Click Install Driver
+8. After the install completes, restart your computer (you can cheat and ensure no browser is running - but it is not guaranteed to work). The board should stay in DFU mode - IF - usb power remains during the reboot. If not, execute step 2 again.
+9. Open up the raceflight configurator.
+10. Go to firmware flasher, select "No reboot sequence"
+11. Load Firmware [Local]
+12. Browse to and select the proper hex file. (raceflight_REVO.hex for the revo, for example)
+13. Click flash firmware.
+14. Your device now works and can be flashed normally through the firmware flasher using load firmware local.
 
 ## Installing STMicro Virtual Commport Driver (VCP):
 
-...
+Many of the F4 boards (REVO, ALIENFLIGHTF4, BLUEJAYF4) utilise the STM32 Virtual Com Port (VCP). This allows the UARTs on board to be utilised whilst the USB is connected. This requires the STM VCP driver to be installed in order for the VCP to be recognised. *NOTE:* this is similar to installing a USB serial driver, e.g. FTDI or SiLabs
+
+The STM32 VCP driver can be downloaded here --> http://www.st.com/web/en/catalog/tools/PF257938
+
+*NOTE:* Once you download and run the installation it has not installed the driver, merely unpacked the choice of drivers. Locate the installation directory and then run the EXE file pertaining to your system.
+
+e.g. C:\Program Files (x86)\STMicroelectronics\Software\Virtual comport driver\Win8\ <- will have two files present. One for 64 bit systems and one for 32 bit systems.
 
 ## Downloads:
 
