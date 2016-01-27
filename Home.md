@@ -1,6 +1,27 @@
 ![RaceFlight](https://raw.githubusercontent.com/rs2k/raceflight/raceflight/docs/assets/raceflight/raceflight-logo.png)
 # Things you need to know
 
+## Installing Raceflight firmware (VCP / DFU boards):
+If you don't want to use the OP bootloader (recommended), make sure you have zadig if you're using Windows. Instructions:
+Step 1. Download Zadig: http://zadig.akeo.ie/
+Step 2. Put device in DFU mode. If this is the first time to put RaceFlight on you need to short the BL or BOOT pads (or press and hold the BOOT tactile button) while plugging the USB into the board.
+Step 3. Open Zadig.
+Step 4. Options > List All Devices
+Step 5. Click on the drop bown box and click the device listed STM32 BOOTLOADER
+Step 6. In the box to the right of the green arrow, select WinUSB (v6.1.7600.16385)
+Step 7. Click Install Driver
+Step 8. After the install completes, restart your computer (you can cheat and ensure no browser is running - but it is not guaranteed to work).
+Step 9. Open up the raceflight configurator.
+Step 10. Go to firmware flasher, select "No reboot sequence"
+Step 11. Load Firmware [Local]
+Step 12. Browse to and select the proper hex file. (raceflight_REVO.hex for the revo, for example)
+Step 13. Click flash firmware.
+Step 14. Your device now works and can be flashed normally through the firmware flasher using load firmware local.
+
+## Installing STMicro Virtual Commport Driver (VCP):
+
+...
+
 ## Downloads:
 
 (As of 2016-01-23)
