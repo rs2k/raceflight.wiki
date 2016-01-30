@@ -1,7 +1,7 @@
 ![RaceFlight](https://raw.githubusercontent.com/rs2k/raceflight/raceflight/docs/assets/raceflight/raceflight-logo.png)
 # Things you need to know
 
-## Installing Raceflight firmware (VCP / DFU boards):
+## Installing Raceflight firmware (VCP / DFU boards) under Windows:
 If you don't want to use the OP bootloader (recommended), make sure you have zadig if you're using Windows. Instructions:
 
 1. Download Zadig: http://zadig.akeo.ie/
@@ -21,7 +21,7 @@ If you don't want to use the OP bootloader (recommended), make sure you have zad
 1. Click flash firmware.
 1. Your device now works and can be flashed normally through the firmware flasher using load firmware local.
 
-## Installing STMicro Virtual Commport Driver (VCP):
+## Installing STMicro Virtual Commport Driver (VCP) under Windows:
 
 Many of the F4 boards (REVO, ALIENFLIGHTF4, BLUEJAYF4) utilise the STM32 Virtual Com Port (VCP). This allows the UARTs on board to be utilised whilst the USB is connected. This requires the STM VCP driver to be installed in order for the VCP to be recognised. 
 **NOTE:** this is similar to installing a USB serial driver, e.g. FTDI or SiLabs
