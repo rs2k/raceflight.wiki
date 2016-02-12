@@ -19,8 +19,8 @@ If you don't want to use the OP bootloader (recommended), make sure you have zad
 1. Load Firmware [Local]
 1. Browse to and select the proper hex file. (raceflight_REVO.hex for the revo, for example)
 1. Click flash firmware.
-1. Your device now works and can be flashed normally through the firmware flasher using load firmware local.
-1. Once flashed, you need to install the STM VCP driver (see below) for Raceflight Configurator to connect to the board.
+1. The board should start flashing. First indicating an erase, then flash and finally verification.
+1. Once flashed your board will reboot, but you may need to install the STM VCP driver (see below) for Raceflight Configurator to connect to the board.
 
 ## Installing STMicro Virtual Com Port (VCP) Driver under Windows:
 
