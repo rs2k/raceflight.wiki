@@ -22,7 +22,7 @@ If you don't want to use the OP bootloader (recommended), make sure you have zad
 1. Your device now works and can be flashed normally through the firmware flasher using load firmware local.
 1. Once flashed, you need to install the STM VCP driver (see below) for Raceflight Configurator to connect to the board.
 
-## Installing STMicro Virtual Commport Driver (VCP) under Windows:
+## Installing STMicro Virtual Com Port (VCP) Driver under Windows:
 
 Many of the F4 boards (REVO, ALIENFLIGHTF4, BLUEJAYF4) utilise the STM32 Virtual Com Port (VCP). This allows the UARTs on board to be utilised whilst the USB is connected. This requires the STM VCP driver to be installed so that the VCP to be recognised as an additional comm port on the PC. 
 **NOTE:** this is similar to installing a USB serial driver, e.g. FTDI or SiLabs
