@@ -142,5 +142,4 @@ After calibrating your MultiShot flashed ESC with min_Command & max_throttle set
 
 You can watch those video showing this process:
 https://www.youtube.com/watch?v=YWaef8cP0t8
-
 https://www.youtube.com/watch?v=G2c6GYbeFzs
