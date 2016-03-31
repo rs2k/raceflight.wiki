@@ -136,3 +136,11 @@ REVIEW:
 
 **NOTE:**
 Some ESCs will not calibrate at high PWM rates > 800hz, but once calibrated they operate fine at those rates. Trick is to set motor_pwm_rate to 400, calibrate the ESCs and then subsequently up the rate until you are satisfied.
+
+### MultiShot Advanced Calibration
+After calibrating your MultiShot flashed ESC with min_Command & max_throttle set to 1000 & 2000 you will want to find the corresponding values for lowest sable RPM and highest RPM. You can do this by using the motors tab and increasing throttle (starting from zero) for all motors until all spin consistently. Thats the value you want to use for "min_throttle". For max_throttle you will (advice would be to use a mostly depleted 3s lipo to reduce wear on the motor) want to spin up one motor to maximum and then lower it until you hear a rpm change (pitch of tone gets lower) and now just go back up one step to the highest rpm. Thats the value you want to use for max_throttle.
+
+You can watch those video showing this process:
+https://www.youtube.com/watch?v=YWaef8cP0t8
+
+https://www.youtube.com/watch?v=G2c6GYbeFzs
