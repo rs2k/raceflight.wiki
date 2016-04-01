@@ -138,7 +138,7 @@ REVIEW:
 Some ESCs will not calibrate at high PWM rates > 800hz, but once calibrated they operate fine at those rates. Trick is to set motor_pwm_rate to 400, calibrate the ESCs and then subsequently up the rate until you are satisfied.
 
 ### Default PIDs and Settings based on your ESC choice
-Since your ESC choice has a biggest impact on PIDs and other setting we are listing here "defaults" for Kiss, F330 and F39x ESCs.
+Since your ESC choice has a big impact on PIDs and setting we are listing here "defaults" for Kiss, F330 and F39x ESCs.
 
 Kiss
 `````````feature USE_PWM_RATE`````````
@@ -149,10 +149,10 @@ Kiss
 `````````set pid_controller = LUX`````````
 `````````set p_pitchf = 6.500`````````
 `````````set i_pitchf = 1.500`````````
-`````````set d_pitchf = 0.140`````````
+`````````set d_pitchf = 0.0.28`````````
 `````````set p_rollf = 5.000`````````
 `````````set i_rollf = 0.950`````````
-`````````set d_rollf = 0.110`````````
+`````````set d_rollf = 0.022`````````
 `````````set p_yawf = 9.300`````````
 `````````set i_yawf = 1.750`````````
 `````````set d_yawf = 0.000`````````
