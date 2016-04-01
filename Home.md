@@ -137,7 +137,7 @@ REVIEW:
 **NOTE:**
 Some ESCs will not calibrate at high PWM rates > 800hz, but once calibrated they operate fine at those rates. Trick is to set motor_pwm_rate to 400, calibrate the ESCs and then subsequently up the rate until you are satisfied.
 
-### Default PIDs and Settings based on your ESC choice
+## Default PIDs and Settings based on your ESC choice
 Since your ESC choice has a big impact on PIDs and setting we are listing here "defaults" for Kiss, F330 and F39x ESCs.
 
 Kiss
@@ -206,7 +206,7 @@ F39X
 Chances are you can go up at least 20% on Kp and Kd but those default settings should get you pretty close to your perfect tune.
 
 
-### Advanced ESC Calibration with MultiShot 
+## Advanced ESC Calibration with MultiShot 
 After calibrating your MultiShot flashed ESC with min_Command & max_throttle set to 1000 & 2000 you will want to find the corresponding values for lowest sable RPM and highest RPM. You can do this by using the motors tab and increasing throttle (starting from zero) for all motors until all spin consistently. Thats the value you want to use for "min_throttle". For max_throttle you will (advice would be to use a mostly depleted 3s lipo to reduce wear on the motor for this) want to spin up one motor to maximum and then lower it until you hear a rpm change (pitch of tone gets lower) and now just go back up one step to the highest rpm. Thats the value you want to use for max_throttle.
 
 You can watch those videos showing the process:
