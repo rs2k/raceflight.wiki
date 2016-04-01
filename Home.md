@@ -137,6 +137,72 @@ REVIEW:
 **NOTE:**
 Some ESCs will not calibrate at high PWM rates > 800hz, but once calibrated they operate fine at those rates. Trick is to set motor_pwm_rate to 400, calibrate the ESCs and then subsequently up the rate until you are satisfied.
 
+### Default PIDs and Settings based on your ESC choice
+Since your ESC choice has a biggest impact on PIDs and other setting we are listing here "defaults" for Kiss, F330 and F39x ESCs.
+
+Kiss
+feature USE_PWM_RATE
+feature -MULTISHOT
+feature ONESHOT125
+set motor_pwm_rate=4000
+set rf_loop_ctrl=H4
+set pid_controller = LUX
+set p_pitchf = 6.500
+set i_pitchf = 1.500
+set d_pitchf = 0.140
+set p_rollf = 5.000
+set i_rollf = 0.950
+set d_rollf = 0.110
+set p_yawf = 9.300
+set i_yawf = 1.750
+set d_yawf = 0.000
+set gyro_lpf_hz = 70
+set dterm_lpf_hz = 70
+set yaw_pterm_cut_hz = 30
+
+F330
+feature USE_PWM_RATE
+feature MULTISHOT
+feature -ONESHOT125
+set motor_pwm_rate=4000
+set rf_loop_ctrl=H8
+set pid_controller = LUX
+set p_pitchf = 6.500
+set i_pitchf = 1.500
+set d_pitchf = 0.130
+set p_rollf = 5.000
+set i_rollf = 0.950
+set d_rollf = 0.095
+set p_yawf = 9.300
+set i_yawf = 1.750
+set d_yawf = 0.000
+set gyro_lpf_hz = 75
+set dterm_lpf_hz = 75
+set yaw_pterm_cut_hz = 30
+
+F39X
+    feature USE_PWM_RATE
+    feature MULTISHOT
+    feature -ONESHOT125
+    set motor_pwm_rate=16000
+    set rf_loop_ctrl=H8
+    set pid_controller = LUX
+    set p_pitchf = 6.500
+    set i_pitchf = 1.500
+    set d_pitchf = 0.130
+    set p_rollf = 5.000
+    set i_rollf = 0.950
+    set d_rollf = 0.100
+    set p_yawf = 10.00
+    set i_yawf = 1.750
+    set d_yawf = 0.000
+    set gyro_lpf_hz = 80
+    set dterm_lpf_hz = 80
+    set yaw_pterm_cut_hz = 30
+
+
+
+
 ### Advanced ESC Calibration with MultiShot 
 After calibrating your MultiShot flashed ESC with min_Command & max_throttle set to 1000 & 2000 you will want to find the corresponding values for lowest sable RPM and highest RPM. You can do this by using the motors tab and increasing throttle (starting from zero) for all motors until all spin consistently. Thats the value you want to use for "min_throttle". For max_throttle you will (advice would be to use a mostly depleted 3s lipo to reduce wear on the motor for this) want to spin up one motor to maximum and then lower it until you hear a rpm change (pitch of tone gets lower) and now just go back up one step to the highest rpm. Thats the value you want to use for max_throttle.
 
