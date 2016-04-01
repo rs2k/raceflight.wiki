@@ -141,6 +141,7 @@ Some ESCs will not calibrate at high PWM rates > 800hz, but once calibrated they
 Since your ESC choice has a big impact on PIDs and setting we are listing here "defaults" for Kiss, F330 and F39x ESCs.
 
 Kiss
+
 `````````feature USE_PWM_RATE`````````
 `````````feature -MULTISHOT`````````
 `````````feature ONESHOT125`````````
@@ -161,6 +162,7 @@ Kiss
 `````````set yaw_pterm_cut_hz = 30`````````
 
 F330
+
 `````````feature USE_PWM_RATE`````````
 `````````feature MULTISHOT`````````
 `````````feature -ONESHOT125`````````
@@ -181,6 +183,7 @@ F330
 `````````set yaw_pterm_cut_hz = 30`````````
 
 F39X
+
   `````````  feature USE_PWM_RATE`````````
     `````````feature MULTISHOT`````````
     `````````feature -ONESHOT125`````````
