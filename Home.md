@@ -203,7 +203,7 @@ F39X
     `````````set dterm_lpf_hz = 80`````````
     `````````set yaw_pterm_cut_hz = 30`````````
 
-Chances are you can go up at least 20% on Kp and Kd but this default settings should get you close to your perfect tune.
+Chances are you can go up at least 20% on Kp and Kd but this default settings should get you pretty close to your perfect tune.
 
 
 ### Advanced ESC Calibration with MultiShot 
