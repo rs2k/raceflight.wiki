@@ -1,5 +1,7 @@
 The default settings described here are for the RC8 release. If you have built from master there are significant changes in the wind, as a consequence of BetaFlight 2.6 merging, that will result in existing LUXFloat PIDS being out considerably.
 
+Since your ESC choice has a big impact on PIDs and setting, we are listing here "defaults" for Kiss, F330 and F39x ESCs.
+
 ## OneSHOT PID settings
 
 For the KISS ESC:
