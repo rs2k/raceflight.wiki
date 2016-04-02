@@ -1,7 +1,7 @@
-# OneSHOT PID settings
+## OneSHOT PID settings
 
 
-# MultiSHOT PID settings
+## MultiSHOT PID settings
 
 Try these defaults if you use MultiShot on F330s (LB20):
 ```
