@@ -1,3 +1,5 @@
+The default settings described here are for the RC8 release. If you have built from master there are significant changes in the wind, as a consequence of BetaFlight 2.6 merging, that will result in existing LUXFloat PIDS being out considerably.
+
 ## OneSHOT PID settings
 
 
