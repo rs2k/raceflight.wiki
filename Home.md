@@ -5,6 +5,8 @@
 
 [Installation](./Installing-RaceFlight) - installing the RaceFlight firmware.
 
+[Default PID Settings](./Default-PID-settings) - getting started with the basic settings.
+
 ## Downloads:
 
 (As of 2016-01-23)
