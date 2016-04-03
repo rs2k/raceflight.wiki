@@ -38,15 +38,17 @@ Raceflight + Multishot: use increased control loop frequency, decreased control 
 (As of 2016-01-23)
 
 Options are:
-L1, M1, M2, M4, M8, H1, H2, H4, and H8.
+```L1, M1, M2, M4, M8, H1, H2, H4, and H8.```
 
 Default on Revolution is H4, M4 is recommended for all targets.
 
 For F1s and most F3s
+```
 L1 is 1KHz gyro with 1KHz motor write
 M1, M2, M4, M8, H1, H2, H4, H8 is 2KHz gyro using bypassed DLPF config with 2KHz motor write and looptime (No aliasing)
-
+```
 For some F3s and Revo:
+```
 L1 is 1KHz gyro with 1KHz motor write
 M1 is 1KHz gyro using medium DLPF config with 1KHz motor write and looptime (No aliasing)
 M2 is 2KHz gyro using medium DLPF config with 2KHz motor write and looptime (No aliasing)
@@ -56,12 +58,13 @@ H1 is 1KHz gyro using bypassed DLPF config with 1KHz motor write and looptime (N
 H2 is 2KHz gyro using bypassed DLPF config with 2KHz motor write and looptime (No aliasing)
 H4 is 4KHz gyro using bypassed DLPF config with 4KHz motor write and looptime (No aliasing)
 H8 is 8KHz gyro using bypassed DLPF config with 8KHz motor write and looptime (No aliasing) (Not yet recommended)
-
+```
 For some F3s and non revo F4s
+```
 L1 is 1KHz gyro with 1KHz motor write
 M1, M2, M4, M8 is 8KHz gyro and looptime using medium DLPF config with 4KHz motor write (No aliasing)
 H1, H2, H4, H8 is 8KHz gyro and looptime using high DLPF config with 4KHz motor write (No aliasing)
-
+```
 ### PID Controllers
 
 Default PID controller is LUXFLOAT and is recommended. Default PIDs are:
