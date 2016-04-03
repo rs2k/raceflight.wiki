@@ -1,6 +1,9 @@
 ![RaceFlight](https://raw.githubusercontent.com/rs2k/raceflight/raceflight/docs/assets/raceflight/raceflight-logo.png)
 # Things you need to know
 
+## Installing RaceFlight
+
+[Installion](#)
 
 ## Downloads:
 
