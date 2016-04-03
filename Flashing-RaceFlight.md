@@ -1,4 +1,4 @@
-## Installing Raceflight firmware (VCP / DFU boards) under Windows:
+## VCP / DFU boards under Windows:
 If you don't want to use the OP bootloader (recommended), make sure you have zadig if you're using Windows. Instructions:
 
 1. Download Zadig: http://zadig.akeo.ie/
