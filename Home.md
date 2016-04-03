@@ -10,23 +10,11 @@
 ## Downloads:
 
 (As of 2016-01-23)
-* Raceflight: 
-
-https://www.dropbox.com/sh/b6owf9b3z45ytpt/AAA4MXZ96YPXCLagoujpq7mja?dl=0
-* Multishot for BLHeli: 
-
-https://www.dropbox.com/sh/e2ixmcim29grk42/AAALTM4hNB0lIq7ktDD5J_E1a?dl=0
-* Configurator Chrome App: 
-
-https://chrome.google.com/webstore/detail/raceflight-configurator/ffkgelfmnmeofidahjaefimpdgekflha/
-
-* Zadig Windows Driver (for DFU)
-
-http://zadig.akeo.ie/
-
-* STM32 VCP driver:
-
-http://www.st.com/web/en/catalog/tools/PF257938
+* [Raceflight](https://www.dropbox.com/sh/b6owf9b3z45ytpt/AAA4MXZ96YPXCLagoujpq7mja?dl=0)
+* [Multishot](https://www.dropbox.com/sh/e2ixmcim29grk42/AAALTM4hNB0lIq7ktDD5J_E1a?dl=0) for BLHeli
+* [RaceFlight Configurator](https://chrome.google.com/webstore/detail/raceflight-configurator/ffkgelfmnmeofidahjaefimpdgekflha/) Chrome App
+* [Zadig](http://zadig.akeo.ie/) Windows Driver (for DFU)
+* STM32 [VCP driver](http://www.st.com/web/en/catalog/tools/PF257938)
 
 ## Goals of the Raceflight ecosystem (Raceflight + Multishot)
 
