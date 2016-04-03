@@ -20,6 +20,10 @@ https://www.dropbox.com/sh/e2ixmcim29grk42/AAALTM4hNB0lIq7ktDD5J_E1a?dl=0
 
 https://chrome.google.com/webstore/detail/raceflight-configurator/ffkgelfmnmeofidahjaefimpdgekflha/
 
+* Zadig Windows Driver (for DFU)
+
+http://zadig.akeo.ie/
+
 * STM32 VCP driver:
 
 http://www.st.com/web/en/catalog/tools/PF257938
