@@ -1,9 +1,9 @@
 
 ![RaceFlight](https://raw.githubusercontent.com/rs2k/raceflight/raceflight/docs/assets/raceflight/raceflight-logo.png)
 
-## Goals of the Raceflight ecosystem (Raceflight + Multishot)
+## Goals of the RaceFlight ecosystem
 
-Use increased control loop frequency, decreased control loop latency, and improved control algorithms to make your aircraft fly more precisely with less tuning.
+Raceflight + Multishot: use increased control loop frequency, decreased control loop latency, and improved control algorithms to make your aircraft fly more precisely with less tuning.
 
 ## Things you need to know
 
