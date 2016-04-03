@@ -3,7 +3,7 @@
 
 ## Installing RaceFlight
 
-[Installation](./Flashing-RaceFlight) - installing the RaceFlight firmware.
+[Installation](./Installing-RaceFlight) - installing the RaceFlight firmware.
 
 ## Downloads:
 
