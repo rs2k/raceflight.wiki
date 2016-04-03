@@ -1,26 +1,28 @@
+
 ![RaceFlight](https://raw.githubusercontent.com/rs2k/raceflight/raceflight/docs/assets/raceflight/raceflight-logo.png)
-# Things you need to know
-
-## Installing RaceFlight
-
-[Installation](./Installing-RaceFlight) - installing the RaceFlight firmware.
-
-[Default PID Settings](./Default-PID-settings) - getting started with the basic settings.
-
-## Downloads:
-
-(As of 2016-01-23)
-* [Raceflight](https://www.dropbox.com/sh/b6owf9b3z45ytpt/AAA4MXZ96YPXCLagoujpq7mja?dl=0)
-* [Multishot](https://www.dropbox.com/sh/e2ixmcim29grk42/AAALTM4hNB0lIq7ktDD5J_E1a?dl=0) for BLHeli
-* [RaceFlight Configurator](https://chrome.google.com/webstore/detail/raceflight-configurator/ffkgelfmnmeofidahjaefimpdgekflha/) Chrome App
-* [Zadig](http://zadig.akeo.ie/) Windows Driver (for DFU)
-* STM32 [VCP driver](http://www.st.com/web/en/catalog/tools/PF257938)
 
 ## Goals of the Raceflight ecosystem (Raceflight + Multishot)
 
 Use increased control loop frequency, decreased control loop latency, and improved control algorithms to make your aircraft fly more precisely with less tuning.
 
-## Differences from Betaflight
+## Things you need to know
+
+### Installing RaceFlight
+
+[Installation](./Installing-RaceFlight) - installing the RaceFlight firmware.
+
+[Default PID Settings](./Default-PID-settings) - getting started with the basic settings.
+
+### Downloads:
+
+(As of 2016-01-23)
+* [RaceFlight Firmware](https://www.dropbox.com/sh/b6owf9b3z45ytpt/AAA4MXZ96YPXCLagoujpq7mja?dl=0)
+* [Multishot](https://www.dropbox.com/sh/e2ixmcim29grk42/AAALTM4hNB0lIq7ktDD5J_E1a?dl=0) for BLHeli
+* [RaceFlight Configurator](https://chrome.google.com/webstore/detail/raceflight-configurator/ffkgelfmnmeofidahjaefimpdgekflha/) Chrome App
+* [Zadig](http://zadig.akeo.ie/) Windows Driver (for DFU)
+* STM32 [VCP driver](http://www.st.com/web/en/catalog/tools/PF257938)
+
+### Differences from Betaflight
 
 * Multishot PWM on motor outputs provides lower motor control latency and the possibility of more frequent motor throttle commands (up to 32khz).
 * 4khz loop times and beyond
