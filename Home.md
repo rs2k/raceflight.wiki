@@ -151,7 +151,7 @@ F330
 `````````set dterm_lpf_hz = 75`````````
 `````````set yaw_pterm_cut_hz = 30`````````
 
-F39X
+F39X (and Firefly)
 
   `````````  feature USE_PWM_RATE`````````
     `````````feature MULTISHOT`````````
