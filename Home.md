@@ -107,7 +107,7 @@ REVIEW:
 Some ESCs will not calibrate at high PWM rates > 800hz, but once calibrated they operate fine at those rates. Trick is to set motor_pwm_rate to 400, calibrate the ESCs and then subsequently up the rate until you are satisfied.
 
 ## Default PIDs and Settings based on your ESC choice for F4 FCs
-Since your ESC choice has a big impact on PIDs and setting, we are listing here "defaults" for Kiss, F330 and F39x ESCs.
+Since your ESC choice has a big impact on PIDs and setting, we are listing here "defaults" for Kiss, F330 and F39x (also VGood Firefly) ESCs.
 
 Kiss
 
