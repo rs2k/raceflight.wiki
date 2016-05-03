@@ -88,6 +88,8 @@ The main port has MSP support enabled on it by default.
 
 The main port is connected to an inverter which is automatically enabled as required.  For example, if the main port is used for SBus Serial RX then an external inverter is not required.
 
+_**SBUS Connection with RaceFlight: Pin1=Ground, Pin2=+5V, Pin4=SBUS. Sbus Invert = ON (comment by --Oz--)**_
+
 # Flex Port
 
 The flex port will be enabled in I2C mode unless USART3 is used.  You can connect external I2C sensors and displays to this port.
