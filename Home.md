@@ -188,6 +188,6 @@ You can watch those videos showing the process:
 * BlueJayF4 http://www.rcgroups.com/forums/showthread.php?t=2593106
 * KKNGF4 (KopterKontrolNG) http://www.rcgroups.com/forums/showthread.php?t=2628430
 * FalconF4 http://www.rcgroups.com/forums/showthread.php?t=2634785
-* HooliganF4
+* HooliganF4 (unreleased)
 
 
