@@ -181,3 +181,13 @@ After calibrating your MultiShot flashed ESC with min_Command & max_throttle set
 You can watch those videos showing the process:
 * Screen Capture: https://www.youtube.com/watch?v=YWaef8cP0t8
 * Camera View: https://www.youtube.com/watch?v=G2c6GYbeFzs
+
+## Overview of Recommended and Tested STM32F4 FlightController:
+OpenPilot Revolution
+TauLabs Sparky2
+BlueJayF4 http://www.rcgroups.com/forums/showthread.php?t=2593106
+KKNGF4 (KopterKontrolNextGen) http://www.rcgroups.com/forums/showthread.php?t=2628430
+FalconF4 http://www.rcgroups.com/forums/showthread.php?t=2634785
+HooliganF4
+
+
