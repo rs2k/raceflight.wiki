@@ -198,7 +198,7 @@ as RaceFlight being developed for STM32F4 FCs it will only show it's true potent
 * BeeRotorF3
 * 
 
-## Table of Tested STM32F4 FLightController:
+## Table of Tested STM32F4 FlightController:
 
 | Name | Gyro | max gyro read | status | reliability | availability |
 | --- | --- | --- | --- | --- | --- |
