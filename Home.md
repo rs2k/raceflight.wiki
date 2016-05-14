@@ -186,7 +186,7 @@ You can watch those videos showing the process:
 * OpenPilot Revolution
 * TauLabs Sparky2
 * BlueJayF4 http://www.rcgroups.com/forums/showthread.php?t=2593106
-* KKNGF4 (KopterKontrolNextGen) http://www.rcgroups.com/forums/showthread.php?t=2628430
+* KKNGF4 (KopterKontrolNG) http://www.rcgroups.com/forums/showthread.php?t=2628430
 * FalconF4 http://www.rcgroups.com/forums/showthread.php?t=2634785
 * HooliganF4
 
