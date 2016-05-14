@@ -197,3 +197,32 @@ as RaceFlight being developed for STM32F4 FCs it will only show it's true potent
 * SPRF3
 * BeeRotorF3
 * 
+
+Closer Look at the Tested STM32F4 FLightController:
+
+| Name | Gyro | max gyro read | status | reliability | availability |
+| --- | --- | --- | --- | --- | --- |
+| OpenPilot Revolution* | MPU6000 | 8khz (tested) | well tested | great | good |
+| TauLabs Sparky2  | MPU9250 | 32khz (tested) | tested | mostly bad clones | good |
+| OpenPilot Nano | MPU9250 | 16khz (untested) | tested | some bugs | bad |
+| BlueJayF4 | MPU9250 | 32khz (untested)| tested | good | shipping right now |
+| KKNGF4 | MPU6000/MPU6500 | 8khz/32khz (tested) | good | preproduction phase |
+| FalconF4 | MPU9250 | 16khz (untested) | x | x | x |
+| HooliganF4 | MPU9250 | 32khz (tested) | tested | looking good | not yet shipping |
+
+*current recommendation, just works reliably (software and hardware)
+
+Best place to get them:
+* OpenPilot Revolution - http://www.banggood.com/-p-1000068.html
+
+* TauLabs Sparky2 - http://www.hobbiesfly.com/multi-rotors/flight-controller/taulabs-sparky2-0.html
+
+* OpenPilot Nano - no longer sold
+
+* BlueJayF4 - https://bluejayrc.com
+
+* KKNGF4 - write him a PM :) http://www.rcgroups.com/forums/showthread.php?t=2628430
+
+* FalconF4 - http://www.farwestrotors.com
+
+* HooliganF4 - soon to be released here http://ubuyadrone.com
