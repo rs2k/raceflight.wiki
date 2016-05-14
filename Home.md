@@ -185,9 +185,15 @@ You can watch those videos showing the process:
 ## Overview of Recommended and Tested STM32F4 FlightController:
 * OpenPilot Revolution
 * TauLabs Sparky2
+* OpenPilot Nano
 * BlueJayF4 http://www.rcgroups.com/forums/showthread.php?t=2593106
 * KKNGF4 (KopterKontrolNG) http://www.rcgroups.com/forums/showthread.php?t=2628430
 * FalconF4 http://www.rcgroups.com/forums/showthread.php?t=2634785
 * HooliganF4 (unreleased)
 
-
+as RaceFlight being developed for STM32F4 FCs it will only show it's true potential with those FCs listed above, but it still supports (as of right now) F1 and F3 FCs, even without SPI gyros. It's tested on the following FCs.
+* CC3D
+* Naze32
+* SPRF3
+* BeeRotorF3
+* 
