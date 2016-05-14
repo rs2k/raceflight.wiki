@@ -210,7 +210,7 @@ as RaceFlight being developed for STM32F4 FCs it will only show it's true potent
 | FalconF4 | MPU9250 | 16khz (untested) | x | x | x |
 | HooliganF4 | MPU9250 | 32khz (tested) | tested | looking good | not yet shipping |
 
-*current recommendation, just works reliably (software and hardware)
+*current recommendation, just works, reliably software and hardware wise.
 
 Best place to get them:
 * OpenPilot Revolution - http://www.banggood.com/-p-1000068.html
