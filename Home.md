@@ -182,7 +182,7 @@ You can watch those videos showing the process:
 * Screen Capture: https://www.youtube.com/watch?v=YWaef8cP0t8
 * Camera View: https://www.youtube.com/watch?v=G2c6GYbeFzs
 
-## Overview of Recommended and Tested STM32F4 FlightController:
+## Overview of Supported STM32F4 FlightController:
 * OpenPilot Revolution
 * TauLabs Sparky2
 * OpenPilot Nano
