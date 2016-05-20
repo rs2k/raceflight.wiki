@@ -33,7 +33,7 @@ Raceflight + Multishot: use increased control loop frequency, decreased control 
 
 ## New and modified CLI options, what they do, and the default settings
 
-### gyro_lpf
+### gyro_lpf (this should be rf_loop_ctrl. EDIT --Oz--) 
 
 (As of 2016-01-23)
 
