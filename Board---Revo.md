@@ -18,7 +18,7 @@ All Cleanflight support is untested, please report success or failure if you try
 
 # Pinouts
 
-The 10 pin Flexi_IO connector has the following pinout when used in RX_PPM/RX_SERIAL mode
+The 10 pin Flexi_IO connector has the following pinouts when used in RX_PPM/RX_PARALLEL_PWM mode
 
 | Pin | Function  | Notes                            |
 | --- | --------- | -------------------------------- |
@@ -26,14 +26,15 @@ The 10 pin Flexi_IO connector has the following pinout when used in RX_PPM/RX_SE
 | 2   | +5V       |                                  |
 | 3   | | | 
 | 4   | | |
-| 5   | PWM Input 1/PPM Input 1-8 | Enable `feature RX_PPM`  | 
-| 6   | PWM Input 2 | |
-| 7   | PWM Input 3 | |
-| 8   | PWM Input 4 | |
-| 9   | PWM Input 5 | |
-| 10  | PWM Input 6 | |
+| 5   | PWM input 1 / PPM input 1-8 | Enable `feature RX_PPM` | 
+| 6   | PWM input 2 | |
+| 7   | PWM input 3 / USART6 Tx | |
+| 8   | PWM input 4 / USART6 RX | |
+| 9   | PWM input 5 | |
+| 10  | PWM input 6 | |
 
-The 6 pin RC_Output connector has the following pinout when used in RX_PPM/RX_SERIAL mode
+
+The 6 pin RC_Output connector has the following pinouts when used in RX_PPM/RX_PARALLEL_PWM mode
 
 | Pin | Function  | Notes |
 | --- | ----------| ------|
@@ -44,30 +45,6 @@ The 6 pin RC_Output connector has the following pinout when used in RX_PPM/RX_SE
 | 5   | LED Strip |       |
 | 6   | Unused    |       |
 
-The 8 pin RC_Input connector has the following pinouts when used in RX_PARALLEL_PWM mode
-
-| Pin | Function | Notes |
-| --- | ---------| ------|
-| 1   | Ground   |       |
-| 2   | +5V      |       |
-| 3   | Unused   |       | 
-| 4   | CH1      |       |
-| 5   | CH2      |       |
-| 6   | CH3      |       |
-| 7   | CH4/Battery Voltage sensor      | CH4 if battery voltage sensor is disabled |
-| 8   | CH5/CH4  | CH4 if battery voltage monitor is enabled|
-
-The 6 pin RC_Output connector has the following pinouts when used in RX_PARALLEL_PWM mode
-
-| Pin | Function | Notes |
-| --- | ---------| ------|
-| 1   | MOTOR 1  |       |
-| 2   | MOTOR 2  |       |
-| 3   | MOTOR 3  |       |
-| 4   | MOTOR 4  |       |
-| 5   | Unused   |       |
-| 6   | Unused   |       |
-
 # Serial Ports
 
 | Value | Identifier   | Board Markings | Notes                                     |
@@ -75,23 +52,30 @@ The 6 pin RC_Output connector has the following pinouts when used in RX_PARALLEL
 | 1     | VCP          | USB PORT       |                                           |
 | 2     | USART1       | MAIN PORT      | Connected to an MCU controllable inverter |
 | 3     | USART3       | FLEX PORT      |                                           |
-| 4     | USART6       | Flexi-IO       | Pins 4 and 5 (Tx and Rx respectively)     |
+| 4     | USART6       | Flexi-IO       | Pins 7 and 8 (Tx and Rx respectively)     |
 
 USART6 is not available when RX_PARALLEL_PWM is used.
 
-To connect the GUI to the flight controller you just need a USB cable to use the Virtual Com Port (VCP) or you can use UART3 (FLEX Port).
-
-CLI access is only available via the VCP by default.
+To connect the GUI to the flight controller you just need a USB cable to use the Virtual Com Port (VCP) or you can use USART3 (FLEX Port 9600 baud).
 
 # Main Port
 
-The main port has MSP support enabled on it by default.
-
 The main port is connected to an inverter which is automatically enabled as required.  For example, if the main port is used for SBus Serial RX then an external inverter is not required.
 
-_**SBUS Connection with RaceFlight: Pin1=Ground, Pin2=+5V, Pin4=SBUS. Sbus Invert = ON (comment by --Oz--)**_
+## Main port pinout
+
+| Pin | Signal             | Notes                   |
+| --- | ------------------ | ----------------------- |
+| 1   | GND                |                         |
+| 2   | VCC unregulated    |                         |
+| 3   | USART1 TX          | 3.3v level              |
+| 4   | USART1 RX          | 3.3v level (5v tolerant)|
 
 # Flex Port
+
+The Revo uses the same FlexiPort as the CC3D. The port can be used as either a UART or for I2C bus connectivity. It can be connected to serial devices like the OP GPS or any I2C device like the the EagleTree Airspeed expander module, ADCs, I2C ESCs and a lot more. It can also be used to connect Spektrum DSM2/DSMX Satellite to be used as receiver, or any other custom component interfacing with I2C or a serial connection including custom extension boards. Of course, it’s also possible to run a serial Telemetry link to the GCS over the FlexiPort.
+
+The Flex port has MSP support enabled on it by default 9600 Baud.
 
 The flex port will be enabled in I2C mode unless USART3 is used.  You can connect external I2C sensors and displays to this port.
 
@@ -104,8 +88,33 @@ You cannot use USART3 and I2C at the same time.
 | 1   | GND                |                         |
 | 2   | VCC unregulated    |                         |
 | 3   | I2C SCL / UART3 TX | 3.3v level              |
-| 4   | I2C SDA / UART3 RX | 3.3v level (5v tolerant |
+| 4   | I2C SDA / UART3 RX | 3.3v level (5v tolerant)|
 
+# Current/Sonar Port
+
+This port can be configured to accommodate an Autopilot current sensor and a low cost Sonar sensor such as the HC-SR04. It can also be used as a general purpose input/output port or as a one or two channel analog input port.
+
+## Current/Sonar port pinout
+
+| Pin | Signal             | Notes                   |
+| --- | ------------------ | ----------------------- |
+| 1   | GND                |                         |
+| 2   | VCC unregulated    |                         |
+| 3   | Current | 3.3v level              |
+| 4   | Voltage | 3.3v level (5v tolerant)|
+
+# SWD Port
+
+Serial wire debug port. This allows the use of cheap boards like the STM F4 Discovery as an in-circuit debugger to ease the firmware development.
+
+## SWD port pinout
+
+| Pin | Pin Description    |
+| --- | ------------------ |
+| 1   | GND                |
+| 2   | NRS                |
+| 3   | IO                 |
+| 4   | CLK                |
 
 # Flashing
 
