@@ -5,9 +5,9 @@ auto-piloting.  It has three sensors, the MPU6000 SPI based Accelerometer/Gyro, 
 It also features a 16Mbit SPI based EEPROM chip.  It has 6 ports labeled as inputs (one pin each)
 and 6 ports labeled as motor/servo outputs (3 pins each).
 
-It uses an STM32F4 MCU with 1 MB of flash storage , 192 Kb of RAM and runs at 168 MHz.
+It uses an STM32F4 MCU with 2 MB of flash storage , 192 Kb of RAM and runs at 168 MHz.
 
-If issues are found with this board please report via the [github issue tracker](https://github.com/cleanflight/cleanflight/issues).
+If issues are found with this board please report via the [github issue tracker](https://github.com/rs2k/raceflight/issues).
 
 The board has a USB port directly connected to the processor.  Other boards like the Naze and Flip32
 have an on-board USB to uart adapter which connect to the processor's serial port instead.
@@ -16,23 +16,24 @@ All Cleanflight support is untested, please report success or failure if you try
 
 
 
-////////////// All below is untocuhed from CC3D documentation.
 # Pinouts
 
-The 8 pin RC_Input connector has the following pinouts when used in RX_PPM/RX_SERIAL mode
+The 10 pin Flexi_IO connector has the following pinout when used in RX_PPM/RX_SERIAL mode
 
 | Pin | Function  | Notes                            |
 | --- | --------- | -------------------------------- |
 | 1   | Ground    |                                  |
 | 2   | +5V       |                                  |
-| 3   | PPM Input | Enable `feature RX_PPM`     | 
-| 4   | SoftSerial1 TX / Sonar trigger | |
-| 5   | SoftSerial1 RX / Sonar Echo    | |
-| 6   | Current   | Enable `feature CURRENT_METER`.  Connect to the output of a current sensor, 0v-3.3v input |
-| 7   | Battery Voltage sensor | Enable `feature VBAT`. Connect to main battery using a voltage divider, 0v-3.3v input |
-| 8   | RSSI      | Enable `feature RSSI_ADC`.  Connect to the output of a PWM-RSSI conditioner, 0v-3.3v input |
+| 3   | | | 
+| 4   | | |
+| 5   | PWM Input 1/PPM Input 1-8 | Enable `feature RX_PPM`  | 
+| 6   | PWM Input 2 | |
+| 7   | PWM Input 3 | |
+| 8   | PWM Input 4 | |
+| 9   | PWM Input 5 | |
+| 10  | PWM Input 6 | |
 
-The 6 pin RC_Output connector has the following pinouts when used in RX_PPM/RX_SERIAL mode
+The 6 pin RC_Output connector has the following pinout when used in RX_PPM/RX_SERIAL mode
 
 | Pin | Function  | Notes |
 | --- | ----------| ------|
@@ -74,11 +75,11 @@ The 6 pin RC_Output connector has the following pinouts when used in RX_PARALLEL
 | 1     | VCP          | USB PORT       |                                           |
 | 2     | USART1       | MAIN PORT      | Connected to an MCU controllable inverter |
 | 3     | USART3       | FLEX PORT      |                                           |
-| 4     | SoftSerial   | RC connector   | Pins 4 and 5 (Tx and Rx respectively)     |
+| 4     | USART6       | Flexi-IO       | Pins 4 and 5 (Tx and Rx respectively)     |
 
-The SoftSerial port is not available when RX_PARALLEL_PWM is used. The transmission data rate is limited to 19200 baud.
+USART6 is not available when RX_PARALLEL_PWM is used.
 
-To connect the GUI to the flight controller you just need a USB cable to use the Virtual Com Port (VCP) or you can use UART1 (Main Port).
+To connect the GUI to the flight controller you just need a USB cable to use the Virtual Com Port (VCP) or you can use UART3 (FLEX Port).
 
 CLI access is only available via the VCP by default.
 
@@ -108,10 +109,10 @@ You cannot use USART3 and I2C at the same time.
 
 # Flashing
 
-There are two primary ways to get Cleanflight onto a CC3D board.
+There are two primary ways to get Raceflight onto a CC3D REVO board.
 
 * Single binary image mode - best mode if you don't want to use OpenPilot.
-* OpenPilot Bootloader compatible image mode - best mode if you want to switch between OpenPilot and Cleanflight.
+* OpenPilot Bootloader compatible image mode - best mode if you want to switch between OpenPilot and Raceflight.
 
 ## Single binary image mode.
 
