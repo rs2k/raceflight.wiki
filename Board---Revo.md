@@ -2,10 +2,10 @@
 
 The OpenPilot Revolution aka Revo is a board more tuned to Acrobatic flying or GPS based
 auto-piloting.  It has three sensors, the MPU6000 SPI based Accelerometer/Gyro, the MS5611 barometric pressure sensor and the and the Honeywell HMC5883L three axis digital compass module. 
-It also features a 16Mbit SPI based EEPROM chip.  It has 6 ports labeled as inputs (one pin each)
+It also features a 2Mbit SPI based EEPROM chip.  It has 6 ports labeled as inputs (one pin each)
 and 6 ports labeled as motor/servo outputs (3 pins each).
 
-It uses an STM32F4 MCU with 2 MB of flash storage , 192 Kb of RAM and runs at 168 MHz.
+It uses an STM32F4 MCU with 1 MB of flash storage , 192 Kb of RAM and runs at 168 MHz.
 
 If issues are found with this board please report via the [github issue tracker](https://github.com/rs2k/raceflight/issues).
 
